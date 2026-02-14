@@ -1,0 +1,13 @@
+# Flutter
+**/build/
+**/.dart_tool/
+**/.packages
+**/ios/Pods/
+**/android/.gradle/
+
+# Mac
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
